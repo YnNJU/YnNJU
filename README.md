@@ -1,5 +1,8 @@
-## Hi there 👋
+YinYing / YnNJU
+Undergraduate CS student at Nanjing University.  
 
+CS self-study workspace.
+Notes, experiments, and small projects.
 <!--
 **YnNJU/YnNJU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
